@@ -1,0 +1,20 @@
+### Brijesh Dubey
+
+**Senior Data & AI Transformation Manager at Allianz · Co-founder & CTO of Centivence** · Barcelona
+
+I've spent more than ten years shipping data, ML and GenAI to production, most of it in regulated pharma and healthcare under GxP and 21 CFR Part 11.
+
+**Now**
+
+- **Allianz**, since October 2026: leading data and AI transformation.
+- **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
+
+**Before that**
+
+- **Sanofi**, four roles from 2021 to 2026, ending as Data & AI Lead Engineer: the MedVi and MedIS enterprise AI platforms, a streaming multi-agent GenAI system on AWS Bedrock over 100K+ records, and ETL cut from 12 hours to 2.
+- **Johnson & Johnson**: led the team that built Aggrify, AWS job monitoring with $120K a year in projected savings.
+- **TCS for GE**: Treasury and Corporate reporting, including a Foreign Exchange app that cut manual reporting by 90%.
+
+**Stack**: Python · TypeScript · SQL · AWS Bedrock · RAG · LangChain · Snowflake · Databricks · Spark · Metaflow · Terraform · Kubernetes · FastAPI · React
+
+[brijeshd16.com](https://brijeshd16.com) · [LinkedIn](https://linkedin.com/in/brijeshd16)
