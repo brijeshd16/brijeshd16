@@ -1,12 +1,12 @@
-### Brijesh Dubey
+<img src="assets/header.png" alt="Brijesh Dubey: Data and AI Transformation, Barcelona" width="100%">
 
 **Senior Data & AI Transformation Manager at Allianz · Co-founder & CTO of Centivence** · Barcelona
 
-I've spent more than ten years shipping data, ML and GenAI to production, most of it in regulated pharma and healthcare under GxP and 21 CFR Part 11.
+I've spent more than twelve years shipping data, ML and GenAI to production, most of it in pharma and healthcare, and now in insurance.
 
 **Now**
 
-- **Allianz**, since October 2026: leading data and AI transformation.
+- **Allianz**, since October 2026: the Global Migration Factory, moving Home and Motor policies to BMP Retail on Databricks, and the SAS Decommissioning Engine, taken to production on AWS.
 - **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
 
 **Open source**
