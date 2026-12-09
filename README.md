@@ -9,9 +9,13 @@ I've spent more than ten years shipping data, ML and GenAI to production, most o
 - **Allianz**, since October 2026: leading data and AI transformation.
 - **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
 
+**Open source**
+
+- [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls.
+
 **Before that**
 
-- **Sanofi**, four roles from 2021 to 2026, ending as Data & AI Lead Engineer: the MedVi and MedIS enterprise AI platforms, a streaming multi-agent GenAI system on AWS Bedrock over 100K+ records, and ETL cut from 12 hours to 2.
+- **Sanofi**, four roles from April 2021 to October 2026, ending as Data & AI Lead Engineer: the MedVi and MedIS enterprise AI platforms, a streaming multi-agent GenAI system on AWS Bedrock over 100K+ records, and ETL cut from 12 hours to 2.
 - **Johnson & Johnson**: led the team that built Aggrify, AWS job monitoring with $120K a year in projected savings.
 - **TCS for GE**: Treasury and Corporate reporting, including a Foreign Exchange app that cut manual reporting by 90%.
 
