@@ -4,10 +4,13 @@
 
 I've spent more than twelve years shipping data, ML and GenAI to production, most of it in pharma and healthcare, and now in insurance.
 
+> **Building [Centivence](https://centivence.com)**: the collaborative AI workspace for Medical Affairs, Marketing and Market Access teams in pharma. Agents watch new evidence and competitor moves, keep materials up to date and prepare them for MLR review, with every claim traced to its source.
+> [Book a demo](https://centivence.com/book-demo/) · [How it's built](https://brijeshd16.com/centivence)
+
 **Now**
 
 - **Allianz**, since October 2026: the Global Migration Factory, moving Home and Motor policies to BMP Retail on Databricks, and the SAS Decommissioning Engine, taken to production on AWS.
-- **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
+- **Centivence**, since July 2026: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
 
 **Open source**
 
