@@ -11,7 +11,8 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 
 **Open source**
 
-- [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`
+- [pkgqual](https://github.com/brijeshd16/pkgqual): qualify Python packages for GxP and other regulated work. Evidence from PyPI, OSV and deps.dev, a risk level for your intended use and a record QA can sign. What riskmetric does for R, for Python.
+- [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`, a [GitHub Action](https://github.com/brijeshd16/figcheck-action) for CI and a [demo that runs in your browser](https://brijeshd16.github.io/figcheck/).
 - [heard](https://github.com/brijeshd16/heard): a private voice memory for your phone. Record, ask later, hear the exact moment you said it. Whisper runs on the device and every answer is checked against your recordings. [Try it](https://brijeshd16.github.io/heard/).
 
 **Before that**
