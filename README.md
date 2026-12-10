@@ -11,7 +11,7 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 
 **Open source**
 
-- [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls.
+- [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`
 - [heard](https://github.com/brijeshd16/heard): a private voice memory for your phone. Record, ask later, hear the exact moment you said it. Whisper runs on the device and every answer is checked against your recordings. [Try it](https://brijeshd16.github.io/heard/).
 
 **Before that**
