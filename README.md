@@ -2,7 +2,7 @@
 
 **Senior Data & AI Transformation Manager at Allianz · Co-founder & CTO of Centivence** · Barcelona
 
-I've spent more than twelve years shipping data, ML and GenAI to production, most of it in pharma and healthcare, and now in insurance.
+I've spent more than twelve years shipping data, ML and GenAI to production, most of it in pharma and healthcare, and now in insurance. I've led the teams doing it too: eight engineers at Sanofi, in-house and vendor, more than 100 interviews and two people promoted.
 
 > **Building [Centivence](https://centivence.com)**: the collaborative AI workspace for Medical Affairs, Marketing and Market Access teams in pharma. Agents watch new evidence and competitor moves, keep materials up to date and prepare them for MLR review, with every claim traced to its source.
 > [Book a demo](https://centivence.com/book-demo/) · [How it's built](https://brijeshd16.com/centivence)
