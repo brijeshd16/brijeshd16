@@ -9,7 +9,7 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 
 **Now**
 
-- **Allianz**: Global Migration Factory moving Home and Motor policies to BMP Retail on Databricks, and the SAS Decommissioning Engine taken to production on AWS.
+- **Allianz**: leading the Global Migration Factory moving Home and Motor policies to BMP Retail on Databricks (architecture with Allianz Technology, business sign-off, engineering standards) and the multi-tenant SAS Decommissioning Engine production rollout on AWS.
 - **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
 
 **Open source**
