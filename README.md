@@ -14,12 +14,10 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 
 **Open source** ([full toolkit & live demos](https://brijeshd16.com/toolkit))
 
-- [releaseproof](https://github.com/brijeshd16/releaseproof): generate signable compliance evidence packs (`evidence.json`, `evidence.md`, `evidence.html`) for AI and data releases, with EU AI Act and GxP checklists.
-- [regai-mcp](https://github.com/brijeshd16/regai-mcp): MCP server exposing `figcheck`, `pkgqual`, and `releaseproof` for Claude Code, Cursor, and Windsurf.
+- [turnlock](https://github.com/brijeshd16/turnlock): local MCP firewall, native Claude Code and Cursor lifecycle hooks, outbound secret redaction, and per-turn selective undo with a local timeline UI (`pip install turnlock`).
 - [pkgqual](https://github.com/brijeshd16/pkgqual): qualify Python packages for GxP and other regulated work. Evidence from PyPI, OSV and deps.dev, a risk level for your intended use and a record QA can sign. What riskmetric does for R, for Python.
 - [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`, a [GitHub Action](https://github.com/brijeshd16/figcheck-action) for CI and a [demo that runs in your browser](https://brijeshd16.github.io/figcheck/).
-- [regulated-rag-blueprint](https://github.com/brijeshd16/regulated-rag-blueprint): runnable FastAPI + RAG starter repo wiring `figcheck`, `pkgqual`, `releaseproof`, and `regai-mcp` together in CI.
-- [awesome-regulated-ai](https://github.com/brijeshd16/awesome-regulated-ai): curated list of open-source tools, blueprints, and standards for AI in regulated industries.
+- [releaseproof](https://github.com/brijeshd16/releaseproof): generate signable compliance evidence packs (`evidence.json`, `evidence.md`, `evidence.html`) for AI and data releases, with EU AI Act and GxP checklists, plus [regai-mcp](https://github.com/brijeshd16/regai-mcp) for Claude Code and Cursor.
 - [heard](https://github.com/brijeshd16/heard): a private voice memory for your phone. Record, ask later, hear the exact moment you said it. Whisper runs on the device and every answer is checked against your recordings. [Try it](https://brijeshd16.github.io/heard/).
 
 **Before that**
