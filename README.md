@@ -12,12 +12,14 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 - **Allianz**: leading the Global Migration Factory moving Home and Motor policies to BMP Retail on Databricks (architecture with Allianz Technology, business sign-off, engineering standards) and the multi-tenant SAS Decommissioning Engine production rollout on AWS.
 - **Centivence**: co-founder and CTO of an evidence intelligence platform for pharma. Literature engine over PubMed, Europe PMC, OpenAlex and Semantic Scholar, cited reports where every figure is checked against its source, pre-MLR checks against EMA and FDA labels, all on AWS with Bedrock and Terraform. The code is private.
 
-**Open source**
+**Open source** ([full toolkit & live demos](https://brijeshd16.com/toolkit))
 
 - [releaseproof](https://github.com/brijeshd16/releaseproof): generate signable compliance evidence packs (`evidence.json`, `evidence.md`, `evidence.html`) for AI and data releases, with EU AI Act and GxP checklists.
 - [regai-mcp](https://github.com/brijeshd16/regai-mcp): MCP server exposing `figcheck`, `pkgqual`, and `releaseproof` for Claude Code, Cursor, and Windsurf.
 - [pkgqual](https://github.com/brijeshd16/pkgqual): qualify Python packages for GxP and other regulated work. Evidence from PyPI, OSV and deps.dev, a risk level for your intended use and a record QA can sign. What riskmetric does for R, for Python.
 - [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`, a [GitHub Action](https://github.com/brijeshd16/figcheck-action) for CI and a [demo that runs in your browser](https://brijeshd16.github.io/figcheck/).
+- [regulated-rag-blueprint](https://github.com/brijeshd16/regulated-rag-blueprint): runnable FastAPI + RAG starter repo wiring `figcheck`, `pkgqual`, `releaseproof`, and `regai-mcp` together in CI.
+- [awesome-regulated-ai](https://github.com/brijeshd16/awesome-regulated-ai): curated list of open-source tools, blueprints, and standards for AI in regulated industries.
 - [heard](https://github.com/brijeshd16/heard): a private voice memory for your phone. Record, ask later, hear the exact moment you said it. Whisper runs on the device and every answer is checked against your recordings. [Try it](https://brijeshd16.github.io/heard/).
 
 **Before that**
