@@ -14,6 +14,7 @@ I've spent more than twelve years shipping data, ML and GenAI to production, mos
 
 **Open source** ([full toolkit & live demos](https://brijeshd16.com/toolkit))
 
+- **Upstream contributor (merged):** [Apache Iceberg (`apache/iceberg-python#4891`)](https://github.com/apache/iceberg-python/pull/4891), [LanceDB (`lancedb/lancedb#6715`)](https://github.com/lancedb/lancedb/pull/6715), and [Hugging Face (`huggingface/transformers.js#2006`)](https://github.com/huggingface/transformers.js/pull/2006).
 - [turnlock](https://github.com/brijeshd16/turnlock): local MCP firewall, native Claude Code and Cursor lifecycle hooks, outbound secret redaction, and per-turn selective undo with a local timeline UI (`pip install turnlock`).
 - [pkgqual](https://github.com/brijeshd16/pkgqual): qualify Python packages for GxP and other regulated work. Evidence from PyPI, OSV and deps.dev, a risk level for your intended use and a record QA can sign. What riskmetric does for R, for Python.
 - [figcheck](https://github.com/brijeshd16/figcheck): catch made-up numbers in RAG answers by checking every figure against the sources its sentence cites. No dependencies, no model calls. `pip install figcheck`, a [GitHub Action](https://github.com/brijeshd16/figcheck-action) for CI and a [demo that runs in your browser](https://brijeshd16.github.io/figcheck/).
